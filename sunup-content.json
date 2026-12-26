@@ -1,0 +1,36 @@
+{
+  "v": 1,
+  "issued": "2026-12-26",
+  "quotes": [
+    {"id": "q-james-effort", "text": "Keep the faculty of effort alive in you by a little gratuitous exercise every day.", "by": "William James", "from": "The Principles of Psychology, 1890"},
+    {"id": "q-eliot-live-for", "text": "What do we live for, if it is not to make life less difficult to each other?", "by": "George Eliot", "from": "Middlemarch, 1872"}
+  ],
+  "intentions": [
+    {"id": "i-move-first", "text": "I move a little before I sit down to work."},
+    {"id": "i-one-small", "text": "One thing at a time, and the first one small."},
+    {"id": "i-daylight", "text": "I step outside for some daylight."},
+    {"id": "i-sit-to-eat", "text": "I sit down for my meals and taste them."},
+    {"id": "i-rest-tired", "text": "When I’m tired, I rest for a moment."},
+    {"id": "i-breath-phone", "text": "One slow breath before I pick up my phone."},
+    {"id": "i-kind-voice", "text": "I talk to myself the way I’d talk to a friend."},
+    {"id": "i-whole-attention", "text": "I give one small task my whole attention."},
+    {"id": "i-water-desk", "text": "A glass of water on my desk, and I drink it."},
+    {"id": "i-walk-call", "text": "I take one call or one thought for a walk."},
+    {"id": "i-shoulders", "text": "I let my shoulders drop each time I notice them."},
+    {"id": "i-early-evening", "text": "I let the evening get quiet early."},
+    {"id": "i-vegetables", "text": "Something green on my plate."},
+    {"id": "i-small-counts", "text": "The small version counts, and I’ll take it."},
+    {"id": "i-one-person", "text": "I give one person my full attention."},
+    {"id": "i-stand-stretch", "text": "I stand up and stretch when I think of it."},
+    {"id": "i-slow-start", "text": "I start slowly and let the day warm up."},
+    {"id": "i-enough", "text": "I do what fits today, and call that enough."},
+    {"id": "i-notice-good", "text": "I notice one good thing and say it out loud."},
+    {"id": "i-breathe-desk", "text": "A minute of slow breathing at my desk, twice."}
+  ],
+  "tough": { "families": {}, "ideas": [] },
+  "meals": [
+    {"id": "f-eggs-in-tomato", "name": "Eggs in tomato and pepper sauce", "time": "dinner", "minutes": 25, "needs": [{"name": "Onion", "qty": 1, "unit": "", "aisle": "veg"}, {"name": "Peppers", "qty": 2, "unit": "", "aisle": "veg"}, {"name": "Chopped tomatoes", "qty": 2, "unit": "tin", "aisle": "veg"}, {"name": "Eggs", "qty": 4, "unit": "", "aisle": "protein"}, {"name": "Wholemeal bread", "qty": 4, "unit": "slice", "aisle": "grain"}, {"name": "Ground cumin", "qty": 1, "unit": "tsp", "aisle": "other", "home": true}, {"name": "Olive oil", "qty": 1, "unit": "tbsp", "aisle": "other", "home": true}], "steps": ["Soften the sliced onion and peppers in oil with the cumin.", "Add the tomatoes and simmer for 10 minutes.", "Make four hollows, break in the eggs, cover and cook until set. Serve with the bread."], "prep": "Slice the onion and peppers for the eggs in tomato sauce", "contains": ["egg", "gluten"]},
+    {"id": "f-lentil-beetroot", "name": "Lentil, beetroot and feta salad", "time": "lunch", "minutes": 10, "needs": [{"name": "Cooked lentils", "qty": 1, "unit": "tin", "aisle": "protein"}, {"name": "Cooked beetroot", "qty": 250, "unit": "g", "aisle": "veg"}, {"name": "Salad leaves", "qty": 1, "unit": "bag", "aisle": "veg"}, {"name": "Feta", "qty": 100, "unit": "g", "aisle": "protein"}, {"name": "Lemon", "qty": 1, "unit": "", "aisle": "veg"}, {"name": "Olive oil", "qty": 1, "unit": "tbsp", "aisle": "other", "home": true}], "steps": ["Rinse the lentils and cut the beetroot into chunks.", "Toss with the leaves, lemon juice and oil.", "Crumble the feta over the top."], "contains": ["milk"]},
+    {"id": "f-bean-tacos", "name": "Sweet potato and black bean tacos", "time": "dinner", "minutes": 35, "twice": true, "needs": [{"name": "Sweet potatoes", "qty": 3, "unit": "", "aisle": "veg"}, {"name": "Black beans", "qty": 2, "unit": "tin", "aisle": "protein"}, {"name": "Tomatoes", "qty": 4, "unit": "", "aisle": "veg"}, {"name": "Little gem lettuce", "qty": 2, "unit": "", "aisle": "veg"}, {"name": "Lime", "qty": 1, "unit": "", "aisle": "veg"}, {"name": "Wholemeal tortillas", "qty": 8, "unit": "", "aisle": "grain"}, {"name": "Smoked paprika", "qty": 2, "unit": "tsp", "aisle": "other", "home": true}, {"name": "Olive oil", "qty": 1, "unit": "tbsp", "aisle": "other", "home": true}], "steps": ["Heat the oven to 200 °C. Roast the cubed sweet potato with oil and paprika for 25 minutes.", "Warm the rinsed beans. Chop the tomatoes and shred the lettuce.", "Fill the warmed tortillas and squeeze over the lime."], "prep": "Roast the sweet potato for the tacos", "contains": ["gluten"]}
+  ]
+}
