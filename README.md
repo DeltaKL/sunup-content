@@ -6,4 +6,4 @@ There is nothing here about any person. Every entry is checked before it is adde
 
 ## Supermarket prices
 
-`sunup-prices.json` holds the price of one everyday product per meal ingredient, at Dutch supermarkets. The prices come from [checkjebon.nl](https://github.com/supermarkt/checkjebon) (MIT licence), which says they may be reused. They are an indication only: check the shop. `prices/products.json` says which product stands for which ingredient, and `sh prices/update.sh` rebuilds the file, which a daily action does.
+`sunup-prices.json` holds the price of one everyday product per meal ingredient, at Dutch supermarkets. The prices come from [checkjebon.nl](https://github.com/supermarkt/checkjebon) (MIT licence), which says they may be reused; Aldi's are read once a day from the public product pages of aldi.nl (`prices/aldi.mjs`). They are an indication only: check the shop. `prices/products.json` says which product stands for which ingredient, and `sh prices/update.sh` rebuilds the file, which a daily action does.
