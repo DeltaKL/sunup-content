@@ -1,7 +1,7 @@
 {
  "v": 1,
  "dated": "2026-12-12",
- "source": "checkjebon.nl",
+ "source": "checkjebon.nl; Aldi from aldi.nl",
  "shops": {
   "jumbo": {
    "name": "Jumbo",
@@ -21,12 +21,12 @@
      "eur": 1.99,
      "per": 5
     },
-    "Berries|handful": {
+    "Berries or chopped fruit|handful": {
      "n": "Jumbo Vriesverse Blauwe Bessen Voordeelverpakking 750 g",
      "eur": 4.99,
      "per": 10
     },
-    "Berries or chopped fruit|handful": {
+    "Berries|handful": {
      "n": "Jumbo Vriesverse Blauwe Bessen Voordeelverpakking 750 g",
      "eur": 4.99,
      "per": 10
@@ -141,15 +141,15 @@
      "eur": 0.79,
      "per": 450
     },
-    "Green beans|g": {
-     "n": "Jumbo Sperziebonen 500 g",
-     "eur": 2.19,
-     "per": 500
-    },
     "Grated cheese|g": {
      "n": "Jumbo Geraspte Kaas Jong Belegen 30+ 150 g",
      "eur": 2.99,
      "per": 150
+    },
+    "Green beans|g": {
+     "n": "Jumbo Sperziebonen 500 g",
+     "eur": 2.19,
+     "per": 500
     },
     "Hummus|g": {
      "n": "Jumbo Hummus Naturel 200 g",
@@ -381,12 +381,12 @@
      "eur": 0.99,
      "per": 5
     },
-    "Berries|handful": {
+    "Berries or chopped fruit|handful": {
      "n": "Diepvries blauwe bessen",
      "eur": 1.59,
      "per": 4
     },
-    "Berries or chopped fruit|handful": {
+    "Berries|handful": {
      "n": "Diepvries blauwe bessen",
      "eur": 1.59,
      "per": 4
@@ -491,15 +491,15 @@
      "eur": 0.37,
      "per": 230
     },
-    "Green beans|g": {
-     "n": "Sperziebonen",
-     "eur": 1.89,
-     "per": 500
-    },
     "Grated cheese|g": {
      "n": "Geraspte kaas",
      "eur": 2.49,
      "per": 200
+    },
+    "Green beans|g": {
+     "n": "Sperziebonen",
+     "eur": 1.89,
+     "per": 500
     },
     "Halloumi|g": {
      "n": "Halloumi",
@@ -764,6 +764,292 @@
     "Wholewheat spaghetti|g": {
      "n": "Bio+ spaghetti volkoren bio",
      "eur": 0.85,
+     "per": 500
+    }
+   }
+  },
+  "aldi": {
+   "name": "Aldi",
+   "dated": "2026-12-27",
+   "items": {
+    "Avocado|": {
+     "n": "Aldi Eetrijpe avocado's, 2 stuks",
+     "eur": 1.99,
+     "per": 2
+    },
+    "Banana or berries|handful": {
+     "n": "Aldi Bananen, Per kg",
+     "eur": 1.19,
+     "per": 6
+    },
+    "Bananas|": {
+     "n": "Aldi Bananen, Per kg",
+     "eur": 1.19,
+     "per": 6
+    },
+    "Berries or chopped fruit|handful": {
+     "n": "Aldi ALL SEASONS Blauwe bessen, 750 g",
+     "eur": 4.49,
+     "per": 10
+    },
+    "Berries|handful": {
+     "n": "Aldi ALL SEASONS Blauwe bessen, 750 g",
+     "eur": 4.49,
+     "per": 10
+    },
+    "Black beans|tin": {
+     "n": "Aldi ALL SEASONS Zwarte bonen, 400 g",
+     "eur": 0.99,
+     "per": 1
+    },
+    "Broccoli|head": {
+     "n": "Aldi Broccoli, 500 g",
+     "eur": 0.99,
+     "per": 1
+    },
+    "Brown rice|g": {
+     "n": "Aldi BON-RI Zilvervliesrijst, 1 kg",
+     "eur": 0.95,
+     "per": 1000
+    },
+    "Carrots|": {
+     "n": "Aldi Waspeen, 500 g",
+     "eur": 0.99,
+     "per": 6
+    },
+    "Cherry tomatoes|g": {
+     "n": "Aldi Cherrytomaten, 250 g",
+     "eur": 0.99,
+     "per": 250
+    },
+    "Chicken breast|g": {
+     "n": "Aldi Kipfilet, 500 g",
+     "eur": 5.65,
+     "per": 500
+    },
+    "Chicken thighs|g": {
+     "n": "Aldi Scharrelkipdijfilet, 400 g",
+     "eur": 4.89,
+     "per": 400
+    },
+    "Chickpeas|tin": {
+     "n": "Aldi ALL SEASONS Kikkererwten, 400 g",
+     "eur": 0.99,
+     "per": 1
+    },
+    "Chopped tomatoes|tin": {
+     "n": "Aldi ALL SEASONS Tomatenblokjes, 400 g",
+     "eur": 0.39,
+     "per": 1
+    },
+    "Cod fillets|": {
+     "n": "Aldi GOLDEN SEAFOOD Kabeljauwfilet, 540 g",
+     "eur": 9.99,
+     "per": 4
+    },
+    "Cooked chicken|g": {
+     "n": "Aldi kipfiletblokjes, 350 g",
+     "eur": 5.59,
+     "per": 350
+    },
+    "Cooked lentils|tin": {
+     "n": "Aldi ALL SEASONS Linzen, 400 g",
+     "eur": 0.99,
+     "per": 1
+    },
+    "Cooked potatoes|g": {
+     "n": "Aldi DAYLICIOUS Krieltjes, 500 g",
+     "eur": 0.99,
+     "per": 500
+    },
+    "Cooked prawns|g": {
+     "n": "Aldi GOLDEN SEAFOOD Cocktailgarnalen, 375 g",
+     "eur": 5.47,
+     "per": 375
+    },
+    "Cottage cheese|g": {
+     "n": "Aldi MILSANI Cottage cheese, 200 g",
+     "eur": 0.79,
+     "per": 200
+    },
+    "Courgette|": {
+     "n": "Aldi Courgette, Per stuk",
+     "eur": 0.72,
+     "per": 1
+    },
+    "Cucumber|": {
+     "n": "Aldi Komkommer, Per stuk",
+     "eur": 0.89,
+     "per": 1
+    },
+    "Eggs|": {
+     "n": "Aldi Scharreleieren, 12 stuks",
+     "eur": 3.29,
+     "per": 12
+    },
+    "Feta|g": {
+     "n": "Aldi LYTTOS Feta, 200 g",
+     "eur": 1.59,
+     "per": 200
+    },
+    "Firm tofu|g": {
+     "n": "Aldi MY VAY Biologische tofu, 500 g",
+     "eur": 1.81,
+     "per": 500
+    },
+    "Frozen peas|g": {
+     "n": "Aldi ALL SEASONS Doperwten, 370 ml",
+     "eur": 0.45,
+     "per": 280
+    },
+    "Grated cheese|g": {
+     "n": "Aldi MOLENLAND Goudse kaas jong belegen 30+ geraspt, 200 g",
+     "eur": 2.19,
+     "per": 200
+    },
+    "Green beans|g": {
+     "n": "Aldi Sperziebonen, 500 g",
+     "eur": 1.99,
+     "per": 500
+    },
+    "Kidney beans|tin": {
+     "n": "Aldi ALL SEASONS Rode kidneybonen, 410 g",
+     "eur": 0.66,
+     "per": 1
+    },
+    "Leeks|": {
+     "n": "Aldi Prei, Per stuk",
+     "eur": 0.55,
+     "per": 1
+    },
+    "Lemon|": {
+     "n": "Aldi Citroenen, 500 g",
+     "eur": 1.49,
+     "per": 4
+    },
+    "Lime|": {
+     "n": "Aldi Limoenen, 250 g",
+     "eur": 0.99,
+     "per": 3
+    },
+    "Little gem lettuce|": {
+     "n": "Aldi Little gem, 2-pack",
+     "eur": 1.59,
+     "per": 2
+    },
+    "Milk or yoghurt|ml": {
+     "n": "Aldi MILSANI Verse halfvolle melk, 1 l",
+     "eur": 0.89,
+     "per": 1000
+    },
+    "Mushrooms|g": {
+     "n": "Aldi Champignons, 250 g",
+     "eur": 1.09,
+     "per": 250
+    },
+    "New potatoes|g": {
+     "n": "Aldi DAYLICIOUS Krieltjes, 500 g",
+     "eur": 0.99,
+     "per": 500
+    },
+    "Onion|": {
+     "n": "Aldi Gele uien, 1 kg",
+     "eur": 0.89,
+     "per": 10
+    },
+    "Pears|": {
+     "n": "Aldi Conference peren, 1 kg",
+     "eur": 1.79,
+     "per": 6
+    },
+    "Peppers|": {
+     "n": "Aldi Rode paprika, Per stuk",
+     "eur": 0.99,
+     "per": 1
+    },
+    "Plain yoghurt|g": {
+     "n": "Aldi MILSANI Halfvolle yoghurt, 1 l",
+     "eur": 0.95,
+     "per": 1000
+    },
+    "Rolled oats|g": {
+     "n": "Aldi GOLDEN BRIDGE Grove volkoren havermout, 500 g",
+     "eur": 0.73,
+     "per": 500
+    },
+    "Salad leaves|bag": {
+     "n": "Aldi DAYLICIOUS IJsbergsla, 200 g",
+     "eur": 1.19,
+     "per": 1
+    },
+    "Salmon fillets|": {
+     "n": "Aldi GOLDEN SEAFOOD Zalmfilets, 2 stuks, 250 g",
+     "eur": 4.59,
+     "per": 2
+    },
+    "Spinach|g": {
+     "n": "Aldi DAYLICIOUS Spinazie, 450 g",
+     "eur": 1.79,
+     "per": 450
+    },
+    "Spring onions|": {
+     "n": "Aldi Bosui, 120 g",
+     "eur": 0.89,
+     "per": 6
+    },
+    "Stir-fry vegetables|g": {
+     "n": "Aldi DAYLICIOUS Chinese roerbakmix, 400 g",
+     "eur": 1.99,
+     "per": 400
+    },
+    "Sweet potatoes|": {
+     "n": "Aldi Zoete aardappelen, 750 g",
+     "eur": 2.29,
+     "per": 3
+    },
+    "Tomatoes|": {
+     "n": "Aldi Ronde tomaten, 500 g",
+     "eur": 1.89,
+     "per": 5
+    },
+    "Tuna in water|tin": {
+     "n": "Aldi GOLDEN SEAFOOD Tonijnfilets in eigen vocht, 195 g",
+     "eur": 1.39,
+     "per": 1
+    },
+    "Unsalted nuts|handful": {
+     "n": "Aldi TRADER JOE'S Amandelen, 200 g",
+     "eur": 1.96,
+     "per": 7
+    },
+    "Walnuts|handful": {
+     "n": "Aldi TRADER JOE'S Walnoten ongebrand, 200 g",
+     "eur": 2.55,
+     "per": 7
+    },
+    "Wholemeal bread|slice": {
+     "n": "Aldi Fijn volkoren, Heel",
+     "eur": 0.93,
+     "per": 16
+    },
+    "Wholemeal tortillas|": {
+     "n": "Aldi TRADER JOE'S Volkoren tortilla wraps, Inhoud: 6 stuks, 370 g",
+     "eur": 0.95,
+     "per": 6
+    },
+    "Wholemeal wraps|": {
+     "n": "Aldi TRADER JOE'S Volkoren tortilla wraps, Inhoud: 6 stuks, 370 g",
+     "eur": 0.95,
+     "per": 6
+    },
+    "Wholewheat pasta|g": {
+     "n": "Aldi CUCINA Penne volkoren, 500 g",
+     "eur": 0.79,
+     "per": 500
+    },
+    "Wholewheat spaghetti|g": {
+     "n": "Aldi CUCINA Spaghetti volkoren, 500 g",
+     "eur": 0.79,
      "per": 500
     }
    }
