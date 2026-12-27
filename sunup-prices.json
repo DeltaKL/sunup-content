@@ -1,0 +1,772 @@
+{
+ "v": 1,
+ "dated": "2026-12-12",
+ "source": "checkjebon.nl",
+ "shops": {
+  "jumbo": {
+   "name": "Jumbo",
+   "items": {
+    "Avocado|": {
+     "n": "Jumbo Avocado",
+     "eur": 1.39,
+     "per": 1
+    },
+    "Banana or berries|handful": {
+     "n": "Jumbo Dole Bananen 5 Stuks",
+     "eur": 1.99,
+     "per": 5
+    },
+    "Bananas|": {
+     "n": "Jumbo Dole Bananen 5 Stuks",
+     "eur": 1.99,
+     "per": 5
+    },
+    "Berries|handful": {
+     "n": "Jumbo Vriesverse Blauwe Bessen Voordeelverpakking 750 g",
+     "eur": 4.99,
+     "per": 10
+    },
+    "Berries or chopped fruit|handful": {
+     "n": "Jumbo Vriesverse Blauwe Bessen Voordeelverpakking 750 g",
+     "eur": 4.99,
+     "per": 10
+    },
+    "Black beans|tin": {
+     "n": "HAK Zwarte Bonen 380g",
+     "eur": 1.49,
+     "per": 1
+    },
+    "Broccoli|head": {
+     "n": "Jumbo Broccoli 500 g",
+     "eur": 1.35,
+     "per": 1
+    },
+    "Brown rice|g": {
+     "n": "Jumbo Biologisch Zilvervliesrijst 400 g",
+     "eur": 1.05,
+     "per": 400
+    },
+    "Carrots|": {
+     "n": "Jumbo Wortelen 500 g",
+     "eur": 1.29,
+     "per": 6
+    },
+    "Cherry tomatoes|g": {
+     "n": "Jumbo Cherry Tomaten 250 g",
+     "eur": 0.99,
+     "per": 250
+    },
+    "Chicken breast|g": {
+     "n": "Jumbo Scharrelkip Kipfilethaasjes 500 g",
+     "eur": 8.32,
+     "per": 500
+    },
+    "Chicken thighs|g": {
+     "n": "Jumbo Kipdijfilet ca. 380g",
+     "eur": 4.71,
+     "per": 380
+    },
+    "Chickpeas|tin": {
+     "n": "Hak Kikkererwten 380 g",
+     "eur": 1.49,
+     "per": 1
+    },
+    "Chopped tomatoes|tin": {
+     "n": "Jumbo Tomatenblokjes 400 g",
+     "eur": 0.33,
+     "per": 1
+    },
+    "Cod fillets|": {
+     "n": "Jumbo Kabeljauwfilet Naturel 2 Stuks ca. 260 g",
+     "eur": 9.35,
+     "per": 2
+    },
+    "Cooked chicken|g": {
+     "n": "Jumbo Scharrelkip Kipfiletblokjes 200 g",
+     "eur": 3.79,
+     "per": 200
+    },
+    "Cooked lentils|tin": {
+     "n": "Hak Linzen 380 g",
+     "eur": 1.49,
+     "per": 1
+    },
+    "Cooked potatoes|g": {
+     "n": "Jumbo Krieltjes 500 g",
+     "eur": 1.09,
+     "per": 500
+    },
+    "Cooked prawns|g": {
+     "n": "Jumbo Cocktail Garnalen 225 g",
+     "eur": 3.99,
+     "per": 225
+    },
+    "Cottage cheese|g": {
+     "n": "Jumbo Cottage Cheese Light 200 g",
+     "eur": 0.89,
+     "per": 200
+    },
+    "Courgette|": {
+     "n": "Jumbo Courgette",
+     "eur": 0.75,
+     "per": 1
+    },
+    "Cucumber|": {
+     "n": "Jumbo Komkommer",
+     "eur": 0.79,
+     "per": 1
+    },
+    "Edamame beans|g": {
+     "n": "Jumbo Edamame Boontjes Gepeld 450 g",
+     "eur": 2.49,
+     "per": 450
+    },
+    "Eggs|": {
+     "n": "Jumbo Vrije Uitloop Eieren M/L 10 Stuks",
+     "eur": 3.99,
+     "per": 10
+    },
+    "Feta|g": {
+     "n": "Jumbo Feta Kaas 43+ Plak 200 g",
+     "eur": 1.79,
+     "per": 200
+    },
+    "Firm tofu|g": {
+     "n": "Vivera Stevige Tofu 280 g",
+     "eur": 2.19,
+     "per": 280
+    },
+    "Frozen peas|g": {
+     "n": "Jumbo Doperwten 680 g",
+     "eur": 0.79,
+     "per": 450
+    },
+    "Green beans|g": {
+     "n": "Jumbo Sperziebonen 500 g",
+     "eur": 2.19,
+     "per": 500
+    },
+    "Grated cheese|g": {
+     "n": "Jumbo Geraspte Kaas Jong Belegen 30+ 150 g",
+     "eur": 2.99,
+     "per": 150
+    },
+    "Hummus|g": {
+     "n": "Jumbo Hummus Naturel 200 g",
+     "eur": 2.59,
+     "per": 200
+    },
+    "Kidney beans|tin": {
+     "n": "Hak Kidney Bonen 380 g",
+     "eur": 1.35,
+     "per": 1
+    },
+    "Leeks|": {
+     "n": "Jumbo Prei",
+     "eur": 0.59,
+     "per": 1
+    },
+    "Lemon|": {
+     "n": "Jumbo Citroenen 500 g",
+     "eur": 1.65,
+     "per": 4
+    },
+    "Lime|": {
+     "n": "Jumbo Limoenen 3 Stuks",
+     "eur": 0.99,
+     "per": 3
+    },
+    "Little gem lettuce|": {
+     "n": "Jumbo Little Gem Romaine Sla 200 g",
+     "eur": 2.99,
+     "per": 2
+    },
+    "Milk or yoghurt|ml": {
+     "n": "Halfvolle Melk 1 L",
+     "eur": 0.73,
+     "per": 1000
+    },
+    "Mixed beans|tin": {
+     "n": "Hak Bonen Mix 380 g",
+     "eur": 1.49,
+     "per": 1
+    },
+    "Mushrooms|g": {
+     "n": "Jumbo Fijne Champignons 250 g",
+     "eur": 1.09,
+     "per": 250
+    },
+    "New potatoes|g": {
+     "n": "Jumbo Krieltjes 500 g",
+     "eur": 1.09,
+     "per": 500
+    },
+    "Onion|": {
+     "n": "Jumbo Gele Uien van Goede Aarde 1 kg",
+     "eur": 0.89,
+     "per": 10
+    },
+    "Pears|": {
+     "n": "Jumbo Conference Peren 1 kg",
+     "eur": 1.89,
+     "per": 6
+    },
+    "Peppers|": {
+     "n": "Jumbo Paprika Rood",
+     "eur": 1.29,
+     "per": 1
+    },
+    "Plain yoghurt|g": {
+     "n": "Halfvolle Yoghurt 1 L",
+     "eur": 0.85,
+     "per": 1000
+    },
+    "Quinoa|g": {
+     "n": "Jumbo Biologisch Quinoa 275 g",
+     "eur": 2.06,
+     "per": 275
+    },
+    "Red lentils|g": {
+     "n": "Jumbo Gedroogde Rode Linzen 500 g",
+     "eur": 1.59,
+     "per": 500
+    },
+    "Red onion|": {
+     "n": "Jumbo Rode Uien van Goede Aarde 500 g",
+     "eur": 1.09,
+     "per": 5
+    },
+    "Rolled oats|g": {
+     "n": "Jumbo Havermout Grove Vlokken Volkoren 500 g",
+     "eur": 0.79,
+     "per": 500
+    },
+    "Rye bread|slice": {
+     "n": "Van Dijk's Ambachtelijk Fries Roggebrood 10 Plakjes 500 g",
+     "eur": 1.45,
+     "per": 10
+    },
+    "Salad leaves|bag": {
+     "n": "Jumbo Gesneden IJsbergsla 200 g",
+     "eur": 1.19,
+     "per": 1
+    },
+    "Salmon fillets|": {
+     "n": "Jumbo Zalmfilet met Huid 2 x 125 g",
+     "eur": 4.49,
+     "per": 2
+    },
+    "Sardines in olive oil|tin": {
+     "n": "John West Sardines in Olijfolie 120g",
+     "eur": 2.69,
+     "per": 1
+    },
+    "Spinach|g": {
+     "n": "Jumbo Bladspinazie 450 g",
+     "eur": 1.25,
+     "per": 450
+    },
+    "Spring onions|": {
+     "n": "Jumbo Bosui",
+     "eur": 0.99,
+     "per": 6
+    },
+    "Stir-fry vegetables|g": {
+     "n": "Jumbo Wokgroenten Oosters 250 g",
+     "eur": 1.99,
+     "per": 250
+    },
+    "Sunflower or pumpkin seeds|tbsp": {
+     "n": "Jumbo Zonnebloempitten Biologisch 500 g",
+     "eur": 3.99,
+     "per": 60
+    },
+    "Sunflower seeds|tbsp": {
+     "n": "Jumbo Zonnebloempitten Biologisch 500 g",
+     "eur": 3.99,
+     "per": 60
+    },
+    "Sweet potatoes|": {
+     "n": "Jumbo Biologisch Zoete Aardappel 750 g",
+     "eur": 2.89,
+     "per": 3
+    },
+    "Tomatoes|": {
+     "n": "Jumbo Tomaten 500g",
+     "eur": 1.99,
+     "per": 5
+    },
+    "Tuna in water|tin": {
+     "n": "Jumbo Tonijnstukken in Water 160 g",
+     "eur": 2.09,
+     "per": 1
+    },
+    "Turkey mince|g": {
+     "n": "Jumbo Kip-Kalkoen Gehakt 300 g",
+     "eur": 3.75,
+     "per": 300
+    },
+    "Unsalted nuts|handful": {
+     "n": "Jumbo Studentenhaver Ongezouten 200 g",
+     "eur": 2.07,
+     "per": 7
+    },
+    "Walnuts|handful": {
+     "n": "Jumbo Ongebrande Walnoten 200 g",
+     "eur": 2.49,
+     "per": 7
+    },
+    "White beans|tin": {
+     "n": "Jumbo Witte Bonen 340 g",
+     "eur": 1.19,
+     "per": 1
+    },
+    "Wholemeal bread|slice": {
+     "n": "Fijn Volkorenbrood",
+     "eur": 0.93,
+     "per": 16
+    },
+    "Wholemeal pitta|": {
+     "n": "Jumbo - Volkoren Pita's - 5 Stuks",
+     "eur": 0.85,
+     "per": 5
+    },
+    "Wholemeal tortillas|": {
+     "n": "Jumbo Mini Tortilla Volkoren 8 Stuks",
+     "eur": 1.09,
+     "per": 8
+    },
+    "Wholemeal wraps|": {
+     "n": "Jumbo Mini Tortilla Volkoren 8 Stuks",
+     "eur": 1.09,
+     "per": 8
+    },
+    "Wholewheat couscous|g": {
+     "n": "Jumbo Durum Couscous Volkoren 400 g",
+     "eur": 1.49,
+     "per": 400
+    },
+    "Wholewheat noodles|g": {
+     "n": "Jumbo Volkoren Mie Nestjes 450 g",
+     "eur": 1.49,
+     "per": 450
+    },
+    "Wholewheat pasta|g": {
+     "n": "Jumbo's Biologisch Volkoren Penne Rigate 500 g",
+     "eur": 1.29,
+     "per": 500
+    },
+    "Wholewheat spaghetti|g": {
+     "n": "Grand'Italia Spaghetti Volkoren 500 g",
+     "eur": 1.99,
+     "per": 500
+    }
+   }
+  },
+  "lidl": {
+   "name": "Lidl",
+   "items": {
+    "Avocado|": {
+     "n": "Avocado",
+     "eur": 1.29,
+     "per": 1
+    },
+    "Banana or berries|handful": {
+     "n": "Bananen",
+     "eur": 0.99,
+     "per": 5
+    },
+    "Bananas|": {
+     "n": "Bananen",
+     "eur": 0.99,
+     "per": 5
+    },
+    "Berries|handful": {
+     "n": "Diepvries blauwe bessen",
+     "eur": 1.59,
+     "per": 4
+    },
+    "Berries or chopped fruit|handful": {
+     "n": "Diepvries blauwe bessen",
+     "eur": 1.59,
+     "per": 4
+    },
+    "Black beans|tin": {
+     "n": "Hak zwarte bonen",
+     "eur": 0.89,
+     "per": 1
+    },
+    "Broccoli|head": {
+     "n": "Broccoliroosjes",
+     "eur": 2.05,
+     "per": 1
+    },
+    "Carrots|": {
+     "n": "Wortels",
+     "eur": 1.29,
+     "per": 12
+    },
+    "Cherry tomatoes|g": {
+     "n": "Cherrytomaten",
+     "eur": 0.92,
+     "per": 250
+    },
+    "Chickpeas|tin": {
+     "n": "Hak kikkererwten",
+     "eur": 0.89,
+     "per": 1
+    },
+    "Chopped tomatoes|tin": {
+     "n": "Tomatenblokjes",
+     "eur": 0.33,
+     "per": 1
+    },
+    "Cod fillets|": {
+     "n": "Kabeljauwfilet",
+     "eur": 6.19,
+     "per": 2
+    },
+    "Cooked beetroot|g": {
+     "n": "Rode bieten gekookt",
+     "eur": 1.79,
+     "per": 500
+    },
+    "Cooked lentils|tin": {
+     "n": "Hak linzen",
+     "eur": 0.89,
+     "per": 1
+    },
+    "Cooked potatoes|g": {
+     "n": "Mini krieltjes",
+     "eur": 1.29,
+     "per": 700
+    },
+    "Cooked prawns|g": {
+     "n": "Noordse garnalen MSC",
+     "eur": 3.49,
+     "per": 100
+    },
+    "Cottage cheese|g": {
+     "n": "Cottage cheese",
+     "eur": 0.69,
+     "per": 200
+    },
+    "Courgette|": {
+     "n": "Courgette",
+     "eur": 0.72,
+     "per": 1
+    },
+    "Cucumber|": {
+     "n": "Komkommer",
+     "eur": 0.75,
+     "per": 1
+    },
+    "Edamame beans|g": {
+     "n": "Edamame zonder schil",
+     "eur": 1.99,
+     "per": 300
+    },
+    "Eggs|": {
+     "n": "Scharreleieren 6 st",
+     "eur": 1.59,
+     "per": 6
+    },
+    "Feta|g": {
+     "n": "Feta kaas",
+     "eur": 1.59,
+     "per": 200
+    },
+    "Firm tofu|g": {
+     "n": "Bio tofu naturel",
+     "eur": 1.45,
+     "per": 250
+    },
+    "Fresh mint|handful": {
+     "n": "Munt",
+     "eur": 0.99,
+     "per": 2
+    },
+    "Frozen peas|g": {
+     "n": "Doperwten",
+     "eur": 0.37,
+     "per": 230
+    },
+    "Green beans|g": {
+     "n": "Sperziebonen",
+     "eur": 1.89,
+     "per": 500
+    },
+    "Grated cheese|g": {
+     "n": "Geraspte kaas",
+     "eur": 2.49,
+     "per": 200
+    },
+    "Halloumi|g": {
+     "n": "Halloumi",
+     "eur": 2.35,
+     "per": 225
+    },
+    "Hummus|g": {
+     "n": "Hummus",
+     "eur": 1.27,
+     "per": 200
+    },
+    "Kidney beans|tin": {
+     "n": "Hak kidneybonen",
+     "eur": 0.89,
+     "per": 1
+    },
+    "Leeks|": {
+     "n": "Prei",
+     "eur": 0.55,
+     "per": 1
+    },
+    "Lemon|": {
+     "n": "Citroenen",
+     "eur": 1.49,
+     "per": 4
+    },
+    "Lime|": {
+     "n": "Limoenen",
+     "eur": 0.99,
+     "per": 3
+    },
+    "Little gem lettuce|": {
+     "n": "Romaine sla",
+     "eur": 0.69,
+     "per": 2
+    },
+    "Milk or yoghurt|ml": {
+     "n": "Houdbare halfvolle melk",
+     "eur": 0.8,
+     "per": 1000
+    },
+    "Mixed beans|tin": {
+     "n": "Hak bonenmix",
+     "eur": 0.99,
+     "per": 1
+    },
+    "Mushrooms|g": {
+     "n": "Champignons",
+     "eur": 1.05,
+     "per": 250
+    },
+    "New potatoes|g": {
+     "n": "Mini krieltjes",
+     "eur": 1.29,
+     "per": 700
+    },
+    "Onion|": {
+     "n": "Uien geel",
+     "eur": 0.89,
+     "per": 8
+    },
+    "Pears|": {
+     "n": "Conference peren",
+     "eur": 1.79,
+     "per": 6
+    },
+    "Peppers|": {
+     "n": "Paprika rood",
+     "eur": 0.99,
+     "per": 1
+    },
+    "Plain yoghurt|g": {
+     "n": "Halfvolle yoghurt",
+     "eur": 0.83,
+     "per": 1000
+    },
+    "Quinoa|g": {
+     "n": "Quinoa",
+     "eur": 2.49,
+     "per": 400
+    },
+    "Red lentils|g": {
+     "n": "Rode linzen",
+     "eur": 1.49,
+     "per": 500
+    },
+    "Red onion|": {
+     "n": "Rode uien",
+     "eur": 0.89,
+     "per": 7
+    },
+    "Rolled oats|g": {
+     "n": "Havermout grove vlokken",
+     "eur": 0.74,
+     "per": 500
+    },
+    "Rye bread|slice": {
+     "n": "Roggebrood",
+     "eur": 1.28,
+     "per": 10
+    },
+    "Salad leaves|bag": {
+     "n": "IJsbergsla naturel",
+     "eur": 0.99,
+     "per": 1
+    },
+    "Salmon fillets|": {
+     "n": "Zalmfilet ASC",
+     "eur": 4.99,
+     "per": 2
+    },
+    "Smoked mackerel|g": {
+     "n": "Gerookte makreelfilet",
+     "eur": 4.99,
+     "per": 250
+    },
+    "Spinach|g": {
+     "n": "Spinazie",
+     "eur": 1.99,
+     "per": 450
+    },
+    "Spring onions|": {
+     "n": "Lente ui",
+     "eur": 0.89,
+     "per": 6
+    },
+    "Stir-fry vegetables|g": {
+     "n": "Japanse wokgroente",
+     "eur": 2.49,
+     "per": 400
+    },
+    "Sunflower or pumpkin seeds|tbsp": {
+     "n": "Zonnebloempitten",
+     "eur": 0.89,
+     "per": 25
+    },
+    "Sunflower seeds|tbsp": {
+     "n": "Zonnebloempitten",
+     "eur": 0.89,
+     "per": 25
+    },
+    "Tomatoes|": {
+     "n": "Tomaten net 1kg",
+     "eur": 0.99,
+     "per": 10
+    },
+    "Tuna in water|tin": {
+     "n": "Tonijn in water MSC,",
+     "eur": 2.79,
+     "per": 1
+    },
+    "Unsalted nuts|handful": {
+     "n": "Amandelen ongezouten",
+     "eur": 2.19,
+     "per": 7
+    },
+    "Walnuts|handful": {
+     "n": "Californische walnoten",
+     "eur": 2.45,
+     "per": 7
+    },
+    "Wholemeal bread|slice": {
+     "n": "Halfje extra volkorenbrood",
+     "eur": 1.09,
+     "per": 10
+    },
+    "Wholemeal tortillas|": {
+     "n": "Wraps volkoren",
+     "eur": 0.93,
+     "per": 6
+    },
+    "Wholemeal wraps|": {
+     "n": "Volkoren wraps",
+     "eur": 0.94,
+     "per": 6
+    },
+    "Wholewheat pasta|g": {
+     "n": "Macaroni volkoren",
+     "eur": 0.36,
+     "per": 500
+    },
+    "Wholewheat spaghetti|g": {
+     "n": "Bio volkoren spaghetti",
+     "eur": 1.49,
+     "per": 250
+    }
+   }
+  },
+  "spar": {
+   "name": "SPAR",
+   "items": {
+    "Avocado|": {
+     "n": "avocado",
+     "eur": 1.59,
+     "per": 2
+    },
+    "Broccoli|head": {
+     "n": "broccoli",
+     "eur": 1.55,
+     "per": 1
+    },
+    "Chickpeas|tin": {
+     "n": "g'woon kikkererwten",
+     "eur": 1.09,
+     "per": 1
+    },
+    "Chopped tomatoes|tin": {
+     "n": "g'woon tomatenblokjes",
+     "eur": 0.45,
+     "per": 1
+    },
+    "Cooked lentils|tin": {
+     "n": "g'woon g'woon Linzen",
+     "eur": 1.05,
+     "per": 1
+    },
+    "Courgette|": {
+     "n": "courgette",
+     "eur": 0.89,
+     "per": 1
+    },
+    "Cucumber|": {
+     "n": "komkommer",
+     "eur": 0.99,
+     "per": 1
+    },
+    "Eggs|": {
+     "n": "scharreleieren wit",
+     "eur": 2.69,
+     "per": 10
+    },
+    "Kidney beans|tin": {
+     "n": "g'woon kidneybonen rood",
+     "eur": 0.75,
+     "per": 1
+    },
+    "Peppers|": {
+     "n": "paprika rood",
+     "eur": 1.45,
+     "per": 1
+    },
+    "Rolled oats|g": {
+     "n": "g'woon havermout fijn",
+     "eur": 0.85,
+     "per": 500
+    },
+    "Salmon fillets|": {
+     "n": "Vis Marine zalmfilet asc",
+     "eur": 4.99,
+     "per": 2
+    },
+    "Wholemeal pitta|": {
+     "n": "g'woon maaltijdpita's volkoren",
+     "eur": 0.99,
+     "per": 5
+    },
+    "Wholewheat pasta|g": {
+     "n": "Bio+ Bio+ Penne Volkoren",
+     "eur": 0.99,
+     "per": 500
+    },
+    "Wholewheat spaghetti|g": {
+     "n": "Bio+ spaghetti volkoren bio",
+     "eur": 0.85,
+     "per": 500
+    }
+   }
+  }
+ }
+}
