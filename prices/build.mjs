@@ -1,0 +1,36 @@
+// Writes ../sunup-prices.json from the checkjebon.nl price data and the product table.
+// Usage: node prices/build.mjs <supermarkets.json> <date of that file> <supermarkets.json from a month earlier>
+import fs from 'node:fs';
+
+const [nowFile, dated, oldFile] = process.argv.slice(2);
+if (!nowFile || !/^\d{4}-\d{2}-\d{2}$/.test(dated ?? '') || !oldFile) throw new Error('usage: build.mjs now.json YYYY-MM-DD month-ago.json');
+const read = (f) => Object.fromEntries(JSON.parse(fs.readFileSync(f, 'utf8')).map((s) => [s.n, s.d]));
+const now = read(nowFile);
+const old = read(oldFile);
+const table = JSON.parse(fs.readFileSync(new URL('./products.json', import.meta.url), 'utf8'));
+const SHOPS = { jumbo: 'Jumbo', lidl: 'Lidl', spar: 'SPAR' };
+
+const shops = {};
+for (const [id, name] of Object.entries(SHOPS)) {
+  // A shop whose prices have not moved in a month is no longer being read: leave it out.
+  const before = new Map((old[id] ?? []).map((p) => [p.l, p.p]));
+  if (!(now[id] ?? []).some((p) => before.has(p.l) && before.get(p.l) !== p.p)) { console.warn(`${name}: prices look stale, left out`); continue; }
+  const items = {};
+  for (const [key, byShop] of Object.entries(table)) {
+    // The first listed product that is still sold wins; the rest stand in for it.
+    for (const [product, per, size] of byShop[id] ?? []) {
+      const found = now[id]
+        .filter((p) => p.n === product && (!size || p.s === size) && p.p >= 0.1 && p.p < 50)
+        .sort((a, b) => a.p - b.p)[0];
+      if (!found) continue;
+      items[key] = { n: product, eur: Math.round(found.p * 100) / 100, per };
+      break;
+    }
+    if (byShop[id]?.length && !items[key]) console.warn(`${name}: nothing found for ${key}`);
+  }
+  if (Object.keys(items).length) shops[id] = { name, items };
+}
+if (!Object.keys(shops).length) throw new Error('No shop has current prices; the old file is kept');
+
+fs.writeFileSync(new URL('../sunup-prices.json', import.meta.url), `${JSON.stringify({ v: 1, dated, source: 'checkjebon.nl', shops }, null, 1)}\n`);
+for (const s of Object.values(shops)) console.log(`${s.name}: ${Object.keys(s.items).length} priced`);
