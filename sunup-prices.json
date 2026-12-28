@@ -770,11 +770,11 @@
   },
   "aldi": {
    "name": "Aldi",
-   "dated": "2026-12-27",
+   "dated": "2026-12-28",
    "items": {
     "Avocado|": {
      "n": "Aldi Eetrijpe avocado's, 2 stuks",
-     "eur": 1.99,
+     "eur": 2.79,
      "per": 2
     },
     "Banana or berries|handful": {
@@ -804,7 +804,7 @@
     },
     "Broccoli|head": {
      "n": "Aldi Broccoli, 500 g",
-     "eur": 0.99,
+     "eur": 1.19,
      "per": 1
     },
     "Brown rice|g": {
@@ -824,7 +824,7 @@
     },
     "Chicken breast|g": {
      "n": "Aldi Kipfilet, 500 g",
-     "eur": 5.65,
+     "eur": 6.9,
      "per": 500
     },
     "Chicken thighs|g": {
@@ -874,12 +874,12 @@
     },
     "Courgette|": {
      "n": "Aldi Courgette, Per stuk",
-     "eur": 0.72,
+     "eur": 0.79,
      "per": 1
     },
     "Cucumber|": {
      "n": "Aldi Komkommer, Per stuk",
-     "eur": 0.89,
+     "eur": 0.69,
      "per": 1
     },
     "Eggs|": {
@@ -909,7 +909,7 @@
     },
     "Green beans|g": {
      "n": "Aldi Sperziebonen, 500 g",
-     "eur": 1.99,
+     "eur": 2.19,
      "per": 500
     },
     "Kidney beans|tin": {
@@ -924,7 +924,7 @@
     },
     "Lemon|": {
      "n": "Aldi Citroenen, 500 g",
-     "eur": 1.49,
+     "eur": 0.99,
      "per": 4
     },
     "Lime|": {
@@ -964,7 +964,7 @@
     },
     "Peppers|": {
      "n": "Aldi Rode paprika, Per stuk",
-     "eur": 0.99,
+     "eur": 1.19,
      "per": 1
     },
     "Plain yoghurt|g": {
@@ -984,7 +984,7 @@
     },
     "Salmon fillets|": {
      "n": "Aldi GOLDEN SEAFOOD Zalmfilets, 2 stuks, 250 g",
-     "eur": 4.59,
+     "eur": 4.75,
      "per": 2
     },
     "Spinach|g": {
@@ -1014,7 +1014,7 @@
     },
     "Tuna in water|tin": {
      "n": "Aldi GOLDEN SEAFOOD Tonijnfilets in eigen vocht, 195 g",
-     "eur": 1.39,
+     "eur": 1.79,
      "per": 1
     },
     "Unsalted nuts|handful": {
