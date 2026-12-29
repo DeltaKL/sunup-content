@@ -770,7 +770,7 @@
   },
   "aldi": {
    "name": "Aldi",
-   "dated": "2026-12-28",
+   "dated": "2026-12-29",
    "items": {
     "Avocado|": {
      "n": "Aldi Eetrijpe avocado's, 2 stuks",
@@ -804,7 +804,7 @@
     },
     "Broccoli|head": {
      "n": "Aldi Broccoli, 500 g",
-     "eur": 1.19,
+     "eur": 1.29,
      "per": 1
     },
     "Brown rice|g": {
@@ -969,7 +969,7 @@
     },
     "Plain yoghurt|g": {
      "n": "Aldi MILSANI Halfvolle yoghurt, 1 l",
-     "eur": 0.95,
+     "eur": 0.99,
      "per": 1000
     },
     "Rolled oats|g": {
@@ -993,7 +993,7 @@
      "per": 450
     },
     "Spring onions|": {
-     "n": "Aldi Bosui, 120 g",
+     "n": "Aldi Bosui, Per bos",
      "eur": 0.89,
      "per": 6
     },
