@@ -1,7 +1,7 @@
 {
   "v": 1,
   "issued": "2026-12-26",
-  "app": {"build":200,"news":["Tapping the flower now zooms into Today itself, and the check circles are back."]},
+  "app": {"build":201,"news":["Two clear lists on Today with dashed add cards, and your step count in the top bar."]},
   "quotes": [
     {"id": "q-james-effort", "text": "Keep the faculty of effort alive in you by a little gratuitous exercise every day.", "by": "William James", "from": "The Principles of Psychology, 1890"},
     {"id": "q-eliot-live-for", "text": "What do we live for, if it is not to make life less difficult to each other?", "by": "George Eliot", "from": "Middlemarch, 1872"},
