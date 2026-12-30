@@ -26,7 +26,7 @@ If you switch it on, Sunup reads from Android's Health Connect, and only what yo
 - **Exercise sessions** (kind, start and end), to show your workouts and count walked minutes.
 - **Sleep sessions** (start, end and time awake), to show your nights in your week, recaps and evening wind-down, and, if you use the coffee counter, to compare nights after coffee.
 
-Sunup only reads, only while it is open, and never writes to Health Connect. What it reads is not sent to me or to anyone else, and is never used for advertising or sold. A short line per day is kept for your recaps for up to about six years. It is part of your own backup if you make one.
+Sunup only reads and never writes to Health Connect. It reads only while it is open, with one exception you can switch on: "Check during the day" under your step mark. Then, about once an hour and also with the app closed, it reads your step totals for today and yesterday and keeps only the check-off when your mark is reached. What it reads is not sent to me or to anyone else, and is never used for advertising or sold. A short line per day is kept for your recaps for up to about six years. It is part of your own backup if you make one.
 
 Switching Health Connect off in Sunup deletes what was read and the daily history. A step mark you set, your best day and the check-offs it made stay, as they are part of your habits. Taking the permission back in Health Connect alone does not delete the daily history; switch it off in Sunup too. Older backup files hold the data until newer copies replace them.
 
