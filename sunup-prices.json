@@ -770,7 +770,7 @@
   },
   "aldi": {
    "name": "Aldi",
-   "dated": "2026-12-29",
+   "dated": "2026-12-30",
    "items": {
     "Avocado|": {
      "n": "Aldi Eetrijpe avocado's, 2 stuks",
@@ -839,7 +839,7 @@
     },
     "Chopped tomatoes|tin": {
      "n": "Aldi ALL SEASONS Tomatenblokjes, 400 g",
-     "eur": 0.39,
+     "eur": 0.44,
      "per": 1
     },
     "Cod fillets|": {
@@ -889,7 +889,7 @@
     },
     "Feta|g": {
      "n": "Aldi LYTTOS Feta, 200 g",
-     "eur": 1.59,
+     "eur": 1.79,
      "per": 200
     },
     "Firm tofu|g": {
