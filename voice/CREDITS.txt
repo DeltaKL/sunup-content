@@ -1,0 +1,4 @@
+The spoken lines in this folder were made with Kokoro, an open speech model
+by hexgrad (https://github.com/hexgrad/kokoro, weights under the Apache 2.0
+licence), run through kokoro-onnx by thewh1teagle (MIT licence). They are
+made by tools/voice/make_voice.py in this repository.
