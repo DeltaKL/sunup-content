@@ -1,7 +1,7 @@
 {
   "v": 1,
   "issued": "2026-12-26",
-  "app": {"build":212,"news":["The moon shows its real phase, small text is clearer, and there's an optional period tracker."]},
+  "app": {"build":213,"news":["A fuller period tracker, a twig that shows how much counted, and springier taps."]},
   "quotes": [
     {"id": "q-james-effort", "text": "Keep the faculty of effort alive in you by a little gratuitous exercise every day.", "by": "William James", "from": "The Principles of Psychology, 1890"},
     {"id": "q-eliot-live-for", "text": "What do we live for, if it is not to make life less difficult to each other?", "by": "George Eliot", "from": "Middlemarch, 1872"},
