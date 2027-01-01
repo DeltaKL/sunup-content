@@ -6,7 +6,7 @@ Sunup is a habit app for Android, made by Sunup Apps ("I", "me"). Questions abou
 
 ## In short
 
-- There is no account, no advertising and no tracking or analytics.
+- There is no account, and Sunup has no ads or analytics of its own. The stretch videos play in YouTube's player, which collects some data and may show adverts and use cookies.
 - What you enter stays on your phone. I have no server, so I never receive it and cannot see it.
 - Data leaves your phone only in the cases listed under "When something leaves your phone". 
 
