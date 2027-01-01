@@ -1,6 +1,6 @@
 # Sunup privacy policy
 
-Last updated: 31 December 2026
+Last updated: 1 January 2027
 
 Sunup is a habit app for Android, made by Sunup Apps ("I", "me"). Questions about privacy go to sunup.gravity@gmail.com.
 
@@ -12,7 +12,7 @@ Sunup is a habit app for Android, made by Sunup Apps ("I", "me"). Questions abou
 
 ## What Sunup keeps on your phone
 
-Your habits and check-offs; things you choose to count or go without (for example sugar or coffee); feelings you name; meals, eating window and shopping list; supplements; sleep and wake times; the dates of your periods, if you turn the period tracker on; walking, strength and breathing sessions; your settings. Much of this says something about your health. It is all optional, it is used only to run the features you see, and it is kept in the app's private storage.
+Your habits and check-offs; things you choose to count or go without (for example sugar or coffee); feelings you name; meals, eating window and shopping list; supplements; sleep and wake times; in the period tracker, if you turn it on, the dates of your periods and what you note on a day, such as flow, symptoms, mood and energy; walking, strength and breathing sessions; your settings. Much of this says something about your health. It is all optional, it is used only to run the features you see, and it is kept in the app's private storage.
 
 If you use the pause before scrolling, Sunup lists the apps installed on your phone so you can pick some. The list is not sent anywhere. Your picks are only included in your own backup.
 
