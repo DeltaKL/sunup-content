@@ -1,6 +1,6 @@
 # Sunup privacy policy
 
-Last updated: 1 January 2027
+Last updated: 2 January 2027
 
 Sunup is a habit app for Android, made by Sunup Apps ("I", "me"). Questions about privacy go to sunup.gravity@gmail.com.
 
@@ -23,6 +23,7 @@ Notifications and the home screen widget are made on your phone. Reminders and t
 If you switch it on, Sunup reads from Android's Health Connect, and only what you allow:
 
 - **Steps**, to show them in your week and recaps and, if you set a step mark, to check that habit off.
+- **Distance**, to show how far you went in your week and recaps.
 - **Exercise sessions** (kind, start and end), to show your workouts and count walked minutes.
 - **Sleep sessions** (start, end and time awake), to show your nights in your week, recaps and evening wind-down, and, if you use the coffee counter, to compare nights after coffee.
 
